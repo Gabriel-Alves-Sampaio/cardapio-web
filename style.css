@@ -1,0 +1,217 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --btnFontColor: #ffffff;
+}
+
+.light-theme{
+    --bg-gradient: linear-gradient(135deg, #f8fafc, #e2e8f0);
+    --primary: #7c3aed;
+    --accent: #a78bfa;
+    --text: #1e293b;
+    --card-bg: #ffffff;
+    --footer-bg: #ffffff;
+}
+
+.dark-theme{
+    --bg-gradient: linear-gradient(135deg, #1e1b2e, #3a2d5a);
+    --primary: #8b5cf6;
+    --accent: #c084fc;
+    --text: #f5f3ff;
+    --card-bg: #2a2140;
+    --footer-bg: #1e1b2e;
+}
+
+body{
+    background: var(--bg-gradient);
+    color: var(--text);
+    transition: 0.4s;
+}
+
+/* 🔥 BOTÃO CORRIGIDO */
+.btn{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    color: var(--btnFontColor);
+    background-color: var(--primary);
+    z-index: 999; /* 🔥 garante que fique acima de tudo */
+}
+
+.btn:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    background-color: var(--accent);
+}
+
+header{
+    background-color: var(--primary);
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0 ;
+}
+
+.banner{
+    background-image: url(imagens/bannersite.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+.banner::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+.banner-content{
+    width: 80%;
+    position: relative;
+    z-index: 1;
+}
+
+nav a{
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    margin: 5px;
+    border-radius: 6px;
+    background: var(--primary);
+    border: 2px solid #fff;
+    transition: 0.2s;
+}
+
+nav a:hover{
+    background: var(--accent);
+    transform: scale(1.1);
+}
+
+main{
+    width: 85%;
+    margin: 2rem auto;
+}
+
+.categoria{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+h2{
+    text-align: center;
+}
+
+.produto{
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 2px solid var(--primary);
+    min-height: 380px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: 0.2s;
+}
+
+.produto:hover{
+    transform: translateY(-5px);
+}
+
+.produto img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid var(--primary);
+}
+
+.produto h3{
+    margin: 10px 0 5px;
+}
+
+.produto p{
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.preco{
+    font-weight: bold;
+}
+
+.Adicionar{
+    margin-top: auto;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.Adicionar:hover{
+    background: var(--accent);
+    transform: scale(1.05);
+}
+
+#pedidos{
+    background: var(--card-bg);
+    padding: 1rem;
+    border-radius: 10px;
+    border: 2px solid var(--primary);
+}
+
+#Finalizar-pedido{
+    background: var(--primary);
+    border: none;
+    color:#fff;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#Finalizar-pedido:hover{
+    background: var(--accent);
+    transform: scale(1.05);
+}
+
+#contato{
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.redes-sociais a{
+    background: var(--primary);
+    color: #fff;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 0.5rem;
+}
+
+footer{
+    text-align: center;
+    padding: 1rem 0;
+    background: var(--footer-bg);
+    color: var(--text);
+}
